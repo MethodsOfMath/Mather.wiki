@@ -1,5 +1,5 @@
 Welcome to the Mather wiki!
-* Story
+* [Story](Story)
 * Menu
 * Previous attempts at a math RPG.
 * Player
