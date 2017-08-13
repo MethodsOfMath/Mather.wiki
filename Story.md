@@ -1,0 +1,1 @@
+The story is loosely based on EarthBound. The story is told by Fred Paz in the beginning of the game. Aliens have invaded and have brainwashed people into thinking they cannot do math. Even worse, the aliens have hacked cell phones and mobile devices and used the electronic signals from these devices to brainwash people into thinking they do not need to know how to use math. 
